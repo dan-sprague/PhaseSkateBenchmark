@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# R
+.Rhistory
+.RData
+
+# Stan
+*.hpp
+*.o
+*.exe
+stan_build/
+stan_output/
+
+# Data/output
+*.csv
+results/
+plots/
+
+# OS
+.DS_Store
